@@ -56,7 +56,7 @@ pkg:golang/github.com/prometheus/common@v0.70.0
 pkg:golang/github.com/prometheus/procfs@v0.21.1
 pkg:golang/github.com/sagikazarmark/slog-shim@v0.1.0
 pkg:golang/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3
-pkg:golang/github.com/spf13/afero@v1.15.0
+pkg:golang/github.com/spf13/afero@v1.16.1
 pkg:golang/github.com/spf13/cast@v1.6.0
 pkg:golang/github.com/spf13/cobra@v1.10.2
 pkg:golang/github.com/spf13/pflag@v1.1.0
