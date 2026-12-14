@@ -1,6 +1,6 @@
 module atlas-cli-plugin-kubernetes/devtools
 
-go 1.27.3
+go 1.27.5
 
 tool (
 	github.com/golang/mock/mockgen
