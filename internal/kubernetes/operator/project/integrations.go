@@ -126,7 +126,7 @@ func convertIntegrationToKubernetes(request ThirdPartyIntegrationRequest, atlasI
 		}))
 		resource.Spec.Prometheus = &akov2.PrometheusIntegration{
 			PrometheusCredentialsSecretRef: akoapi.LocalObjectReference{Name: secretName},
-			Enabled:                        convertEnabledString(atlasIntegration.GetEnabled()),
+			Enabled:                        pointer.Get(atlasIntegration.GetEnabled()),
 			ServiceDiscovery:               atlasIntegration.GetServiceDiscovery(),
 		}
 	case "SLACK":
