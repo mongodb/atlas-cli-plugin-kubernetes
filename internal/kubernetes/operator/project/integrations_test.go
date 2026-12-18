@@ -424,7 +424,7 @@ func TestBuildIntegrations(t *testing.T) {
 							PrometheusCredentialsSecretRef: api.LocalObjectReference{
 								Name: strings.ToLower(projectName) + "-prometheus-integration-secret",
 							},
-							Enabled:          pointer.Get("enabled"),
+							Enabled:          pointer.Get(true),
 							ServiceDiscovery: "http",
 						},
 					},
